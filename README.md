@@ -227,6 +227,11 @@ format:
   - Key: LLM RL, exploration hacking, safety, alignment
   - ExpEnv: LLM RL post-training
 
+- [Can K Heads Explore Better Than One in Online Reinforcement Learning?](https://openreview.net/forum?id=l4bLv71FaG)
+  - Abhishek Jha, Satyapragnya Kar, Kishlay Kumar, Stephanie Milani, Rajesh Ranganath
+  - Key: ensemble exploration, diffusion policy, flow matching policy, disagreement bonus, ICML 2026 DEMO Workshop
+  - ExpEnv: MuJoCo
+
 </details>
 
 ### ICLR 2026
